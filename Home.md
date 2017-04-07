@@ -1,0 +1,3 @@
+# Welcome to the BookingPlatform wiki!
+
+This project is still work in progress...
