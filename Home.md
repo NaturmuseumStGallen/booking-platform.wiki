@@ -1,3 +1,3 @@
-# Welcome to the BookingPlatform wiki!
+# Welcome to the Booking-Platform Wiki!
 
-This project is still work in progress...
+Booking-Platform is an ASP.NET-based web application for easy scheduling and booking of events. It is built to suppport the booking of reoccurring events, in particular guided museum tours, but could easily be altered or extended to allow the booking of hotel rooms, holiday homes, meetings, or any other time-related subject. The application is at its current state only available in German, but all string resources have been packed into one single file to allow easy internationalization, if required.
