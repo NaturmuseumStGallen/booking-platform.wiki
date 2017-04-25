@@ -2,7 +2,7 @@
 
 Booking-Platform is an ASP.NET-based web application for easy scheduling and booking of events. It is built to suppport the booking of reoccurring events, i.e. guided museum tours, but could easily be altered or extended to allow the booking of hotel rooms, holiday homes, meetings or any other time-related subject. The application is at its current state only available in German, but all string resources have been packed into two single files to allow easy internationalization, if required.
 
-[[https://github.com/NaturmuseumStGallen/booking-platform/blob/0c3bd043f1668a94b159c2869c28335f6d613c44/Documentation/Screenshot_Form.png]]
+[[https://github.com/NaturmuseumStGallen/booking-platform/blob/master/Documentation/Screenshot_Form.png]]
 
 > **Please note:**
 >
